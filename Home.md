@@ -5,7 +5,7 @@
 Python 
 Python es un lenguaje de programación creado por Guido van Rossum en el centro para las matemáticas y la informática de CWI-Holanda en 1991 Python es un lenguaje de programación de alto nivel para desarrollar aplicaciones de todo tipo, Su lenguaje sencillo de leer y escribir debido a la alta similitud con el lenguaje humano La filosofía de Python es que es un lenguaje de programación fácil de aprender, escribir y entender, sin que tuviera afectación en su potencial para crear cualquier tipo de aplicación Python es un lenguaje bastante diverso gracias a su librería estándar como el intérprete están disponibles gratuitamente, también por ser una opción multiplataforma ya que tiene todas las herramientas necesarias disponibles.
 
-Ventajas de Python:
+## Ventajas de Python:
 
 •	Python al ser un lenguaje de programación de alto nivel, pero que al mismo tiempo no es tan complicado de aprender a usar para los internautas, 
         posee muchas ventajas a la hora de hacer un código, por ejemplo:
@@ -21,7 +21,7 @@ Ventajas de Python:
 •	Python puede ser descargada en diferentes sistemas operativos, como por ejemplo Windows, Mac, y Linux.
 
 
-Desventajas de Python
+## Desventajas de Python
 
 •	La velocidad con la que interpreta nuestro código Python suele ser más lenta en comparación a otros lenguajes de programación, como lo puede ser 
         C++, Java, C, Ruby, etc.
@@ -32,7 +32,7 @@ Desventajas de Python
 •	Si dependemos de una matriz para crear simulaciones físicas, es más recomendable no usar Python, ya que no trabaja con las matrices por defecto
 
 
-Entre las principales empresas que usan Python, y entre las más importantes tenemos:
+## Entre las principales empresas que usan Python, y entre las más importantes tenemos:
 
 •	La NASA: Las aplicaciones que ejecuta la NASA suelen ser desarrolladas en este lenguaje de programación
 •	Netflix: esta empresa usa algoritmos de marketing, de recomendación, de limpieza, y de exploración de datos desarrollados en Python
@@ -42,7 +42,7 @@ Entre las principales empresas que usan Python, y entre las más importantes ten
 •	Pinterest: Toda la plataforma web fue realizada con Python
 •	Instagram: Python es ideal para Instagram ya que le permite gestionar todas las visitas que recibe diariamente la aplicación.
 
-Procesos de instalación:
+## Procesos de instalación:
 
 1.	Ingresamos al sitio Web de Python. (https://www.python.org/downloads/)
  
@@ -56,7 +56,7 @@ Procesos de instalación:
  
 6.	Finaliza la descarga y ya podemos abrir nuestra consola
 
-// Como descargar Pycharm
+## // Como descargar Pycharm
 
 1.	Primero vamos a necesitar una cuenta en Jetbrains. (https://www.jetbrains.com/es-es/pycharm/download/#section=windows)
 2.	 Elegimos que tipo de IDE de programación deseamos, el profesional puede ser usado si se tiene un correo institucional, y el de la comunidad es de forma gratuita.
@@ -66,7 +66,7 @@ Procesos de instalación:
  
 4. Luego de terminar el proceso de instalación, podemos abrir nuestro IDE y empezar a programar.
 
-EJEMPLOS
+## EJEMPLOS
 
 En Python no se necesita poner la sentencia “System.out.println” y el punto y coma ( ; ) para terminar una expresión.
 
