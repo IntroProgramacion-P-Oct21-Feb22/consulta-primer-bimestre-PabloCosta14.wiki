@@ -4,7 +4,8 @@
 
 ## // Consulta Python Con Imágenes: [https://docdro.id/tjKu34q](https://docdro.id/tjKu34q)
 
-Python 
+## ¿Que es Python?
+ 
 Python es un lenguaje de programación creado por Guido van Rossum en el centro para las matemáticas y la informática de CWI-Holanda en 1991 Python es un lenguaje de programación de alto nivel para desarrollar aplicaciones de todo tipo, Su lenguaje sencillo de leer y escribir debido a la alta similitud con el lenguaje humano La filosofía de Python es que es un lenguaje de programación fácil de aprender, escribir y entender, sin que tuviera afectación en su potencial para crear cualquier tipo de aplicación Python es un lenguaje bastante diverso gracias a su librería estándar como el intérprete están disponibles gratuitamente, también por ser una opción multiplataforma ya que tiene todas las herramientas necesarias disponibles.
 
 ## Ventajas de Python:
